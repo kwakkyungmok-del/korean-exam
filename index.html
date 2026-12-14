@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>국어 시험 대비 소단원 마무리</title>
+<meta name="claude:search" content="국어 시험 대비용 인터랙티브 정리 페이지. 3단원 복합양식과 4단원 반어·풍자·역설, 영상 매체 자료 제작의 핵심 정리를 보며 빈칸을 눌러 정답을 확인한다. 교과서 소단원 마무리 스스로 정리하기를 옮긴 빈칸 암기장 형태.">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--sf:#fff;--ink:#1d2140;--mut:#5d6384;--ac:#5646d6;--ln:#dcdff0;--hl:#ffe27a;--hlt:#3a2f00;--ok:#e4f4ea}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14162a;--sf:#1e2140;--ink:#eceefb;--mut:#a3a8cc;--ac:#a79cff;--ln:#33376a;--hl:#e8c84a;--hlt:#2b2300;--ok:#1d3a2b}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14162a;--sf:#1e2140;--ink:#eceefb;--mut:#a3a8cc;--ac:#a79cff;--ln:#33376a;--hl:#e8c84a;--hlt:#2b2300;--ok:#1d3a2b}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.75 "Noto Sans KR",system-ui,sans-serif;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+header{max-width:760px;margin:0 auto;padding:28px 18px 8px}
+h1{font:700 30px/1.3 "Gowun Batang",serif;margin:0 0 6px}
+header p{margin:0;color:var(--mut);font-size:14px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--ln);padding:10px 18px}
+.bar div{max-width:760px;margin:0 auto;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tab{font:500 14px "Noto Sans KR",sans-serif;border:1px solid var(--ln);background:var(--sf);color:var(--ink);padding:7px 12px;border-radius:8px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--ac);border-color:var(--ac);color:#fff}
+.tab small{opacity:.75;margin-right:5px}
+.tools{margin-left:auto;display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mut)}
+.tools button{font:500 13px "Noto Sans KR",sans-serif;border:1px solid var(--ln);background:transparent;color:var(--ink);padding:6px 10px;border-radius:8px;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+main{max-width:760px;margin:0 auto;padding:10px 18px 60px}
+h2{font:700 22px/1.4 "Gowun Batang",serif;margin:26px 0 4px}
+section.blk{background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:6px 18px 12px;margin:12px 0}
+section.blk h3{font:700 16px "Noto Sans KR",sans-serif;color:var(--ac);margin:12px 0 2px}
+ul{margin:4px 0;padding-left:20px}
+li{margin:3px 0}
+.flow{display:flex;flex-direction:column;gap:6px;margin:8px 0}
+.flow div{border-left:4px solid var(--ac);padding:4px 12px;background:var(--bg);border-radius:0 8px 8px 0}
+.flow b{display:block}
+.blank{font:700 inherit "Noto Sans KR",sans-serif;font-size:inherit;background:var(--hl);color:var(--hlt);border:0;border-radius:5px;padding:0 6px;cursor:pointer;min-width:2.2em;letter-spacing:.15em}
+.blank.on{background:var(--ok);color:var(--ink);letter-spacing:0;box-shadow:inset 0 -2px 0 var(--ac)}
+.q{color:var(--mut);font-size:14px}
+@media (prefers-reduced-motion:no-preference){.blank{transition:background .15s}}
+</style>
+</head>
+<body>
+<header>
+<h1>국어 소단원 마무리 빈칸 정리</h1>
+<p>노란 칸을 누르면 정답이 나와요. 다시 누르면 가려져요.</p>
+</header>
+<div class="bar"><div>
+<span id="tabs" style="display:contents"></span>
+<span class="tools"><span id="cnt"></span><button id="hide">모두 가리기</button><button id="show">모두 보기</button></span>
+</div></div>
+<main id="main"></main>
+<script>
+var D=[
+{id:"u31",u:"3단원",t:"복합양식의 글과 자료 읽기",b:[
+{h:"복합양식이란?",l:["문자, 소리, 그림, 사진, 동영상 등 다양한 {{기호}}이/가 복합적으로 작용하여 의미를 구성하는 것"]},
+{h:"읽기 방법 ① 내용의 타당성",l:["보편타당한 내용을 전달하고 있는지 확인","전하려는 내용과 근거가 긴밀하게 연결되어 있는지 판단","한쪽으로 치우치지 않고 {{공정}}하게 내용을 전개하는지 평가"]},
+{h:"읽기 방법 ② 내용의 신뢰성",l:["정보의 {{출처}}를 명확히 밝혔는지 확인","지나치게 오래된 자료를 사용하지 않았는지 확인","정보 제공자가 해당 분야에서 전문성과 권위를 지니고 있는지 확인"]},
+{h:"읽기 방법 ③ 표현 방법의 적절성",l:["글의 의도나 {{목적}}에 맞는 표현 방법을 사용했는지 확인","사용된 표현 방법이 글의 내용을 잘 뒷받침하는지 평가"]},
+{h:"「인공 지능은 인간의 일자리를 대체할까」 내용",l:["주제: 인공 지능이 미래 사회 일자리에 미칠 수 있는 영향에 대한 예측","부정적인 관점: 인공 지능이 인간의 일자리를 대체할 것임","긍정적인 관점: 인공 지능 분야와 관련한 새로운 일자리가 {{창출}}될 수 있음","갖추어야 할 역량: 창조하는 능력, 돌보는 능력, 조정하는 능력, 인공 지능이 수행하는 업무를 지시 및 관리하고 이를 효율적으로 {{활용}}하는 능력"]},
+{h:"이 글에 사용된 복합양식 자료",l:["인공 지능 활용 사례: 동영상과 그림으로 제시","관련 일자리 수가 증가하는 추세: 꺾은선 그래프로 제시","직업별 인공 지능 노출 지수: {{막대그래프}}로 제시","필요한 역량과 관련한 {{전문가}}의 의견: 동영상으로 제시"]}]},
+{id:"u32",u:"3단원",t:"복합양식 자료를 활용한 글 쓰기",b:[
+{h:"복합양식 자료의 유형별 특징",l:["그림, 사진: 문자로 표현하기 어려운 내용을 직관적으로 보여 줌","{{표}}: 많은 정보를 함축적으로 보여 줌","그래프: 수량을 비교하거나 수량이 변화하는 것을 보기 쉽게 전달함","소리, 음악: 소리와 관련한 정보를 전달하거나 글의 분위기를 형성함","{{동영상}}: 상황이나 사건, 대상의 움직임을 생생하게 보여 줌"]},
+{h:"복합양식 자료의 선별 기준",l:["최신의 자료인가?","글의 목적과 주제에 맞는 자료인가?","자료의 출처가 신뢰할 만하고, {{저작권}}에 위배되지 않는가?","자료에 과장, 축소, 왜곡된 내용은 없는가?","내용을 효과적으로 표현할 수 있는 유형의 자료인가?"]},
+{h:"글 쓰기 과정",f:[["계획하기","글의 종류, 글의 목적, 예상 독자, 글의 주제, 글의 유형 정하기"],["내용 {{생성}}하기","다양한 매체에서 자료 수집하기 / 수집한 자료에서 활용할 자료 선별하기"],["내용 조직하기","{{개요}} 작성하기 / 글의 유형을 고려하여 구체적인 복합양식 자료 활용 계획 세우기"],["표현하기","복합양식 자료를 적절히 활용하여 글의 유형에 맞게 표현하기"],["고쳐쓰기","자신이 쓴 글을 공유 및 점검하며 부족한 부분 수정·보완하기"]]},
+{h:"글을 쓸 때 주의할 점",l:["글의 {{유형}}을 고려하여 내용을 짜임새 있게 조직해야 함","사실이 아니거나 과장된 내용은 제외해야 함","글의 목적과 주제에 알맞은 자료를 제시해야 함","복합양식 자료를 효과적으로 활용해야 함","자료의 저작권을 확인하여 사용 허락을 받고, 출처를 명확히 밝혀야 함"]}]},
+{id:"u41",u:"4단원",t:"반어, 풍자, 역설 표현",b:[
+{h:"반어",l:["반어란? 실제로 표현하려는 의도와 {{반대}}(으)로 나타내는 표현 방법","효과: 있는 그대로 말하는 것보다 강한 인상을 주어 의미를 강조함","효과: 사용하는 맥락에 따라 대상을 비꼬거나 비판하는 뜻을 담을 수도 있음"]},
+{h:"풍자",l:["풍자란? 개인 또는 사회의 부조리 등을 간접적으로 {{비판}}하기 위해 웃음을 사용하는 표현 방법","효과: {{웃음}}을 유발함으로써 독자가 작품을 흥미롭게 감상하도록 하고, 독자와의 공감대를 형성함","효과: 부정적인 대상을 거부감 없이 효과적으로 비판할 수 있음"]},
+{h:"「춘향전」의 {{반어}} 표현",l:["“이렇게 좋은 잔치에 맛난 술과 음식을 양껏 먹고” → 잔치에 와서 푸대접을 받은 상황을 비꼼","“내려오는 벼슬아치들마다 하나같이 훌륭하기만 하구나.” → 모두가 백성들을 수탈하는 {{탐관오리}}임을 비꼼"]},
+{h:"「춘향전」의 풍자 표현",l:["암행어사가 출두하자 변 사또의 생일잔치에 모여 있던 관리들이 혼비백산하여 우스꽝스럽게 도망치는 장면","→ 탐관오리들의 행태와 부조리한 현실을 비판함"]},
+{h:"역설",l:["역설이란? 겉으로는 의미가 {{모순}}되고 이치에 맞지 않는 것처럼 보이지만, 그 속에 말하고자 하는 의미나 {{진리}}를 담고 있는 표현 방법","효과: 독자에게 참신하고 신선한 느낌을 줌","효과: 독자에게 표현에 담긴 의미를 스스로 찾게 하여 말하고자 하는 의미를 강조함"]},
+{h:"「봄 길」의 역설 표현",l:["길이 끝나는 곳에서도 / 길이 있다","길이 끝나는 곳에서도 / 길이 되는 사람이 있다","사랑이 끝난 곳에서도 / 사랑으로 남아 있는 사람이 있다","→ 절망적인 상황을 극복하고 스스로 {{희망}}과/와 사랑이 되어 나아가는 삶의 태도를 강조함"]}]},
+{id:"u42",u:"4단원",t:"영상 매체 자료 제작하기",b:[
+{h:"영상 매체 자료란?",l:["움직이는 영상으로 의미를 표현하고 전달하는 자료"]},
+{h:"영상 매체 자료의 복합양식성",l:["시각적 요소와 청각적 요소가 {{복합적}}으로 어우러져 내용을 더욱 생생하고 감각적으로 전달함","시각적 요소: 카메라와의 거리 및 각도, 자막","청각적 요소: 대사, 효과음, 배경 음악","음성 언어나 문자 언어만 사용할 때보다 다양하고 풍부한 정보를 효과적으로 전달할 수 있음"]},
+{h:"영상 매체 자료의 제작 과정",f:[["{{계획}}하기","제작 목적, 영상의 유형, 제작 영상을 공유할 매체, 예상 시청자, 주제 등을 정함 / 구체적인 기획안을 작성함"],["시나리오 및 스토리보드 쓰기","장면 번호, 해설, 대사, 지시문 등을 넣어 시나리오를 씀 / 주요 장면을 시각화하여 스토리보드를 씀"],["{{촬영}}하기","장면의 내용과 의도에 따라 카메라와 대상 사이의 거리 및 각도를 조절하여 촬영함"],["{{편집}}하기","영상에 배경 음악, 효과음, 자막 등을 넣고 다양한 방법으로 편집함"],["공유 및 평가하기","완성한 영상을 공유하고 평가하며 부족한 부분을 수정·보완함"]]},
+{h:"「중독자 A」의 촬영 방법",l:["석현이의 {{얼굴}}을 가까이에서 촬영하거나, 어깨를 축 늘어뜨린 모습 등을 멀리서 촬영하여 감정이나 상황을 표현함","의도에 따라 카메라의 각도를 다양하게 바꾸어 촬영함"]},
+{h:"「중독자 A」의 편집 방법",l:["배경 음악: 이야기의 분위기와 어울리는 배경 음악을 넣음","{{효과음}}: 상황에 따라 알람 소리, 천둥과 비 내리는 소리 등을 넣음","자막: 인물의 대사, 장면의 제목에 자막을 넣음"]}]}
+];
+var cur=0,main=document.getElementById("main"),tabs=document.getElementById("tabs"),cnt=document.getElementById("cnt");
+function fill(s){return s.replace(/\{\{(.+?)\}\}/g,function(m,a){return '<button class="blank" data-a="'+a+'" aria-label="빈칸, 누르면 정답 표시">'+"□".repeat(a.length)+'</button>'})}
+function render(){
+  var d=D[cur],h='<h2>'+d.u+' · '+d.t+'</h2>';
+  d.b.forEach(function(x){
+    h+='<section class="blk"><h3>'+fill(x.h)+'</h3>';
+    if(x.f){h+='<div class="flow">'+x.f.map(function(r){return '<div><b>'+fill(r[0])+'</b>'+fill(r[1])+'</div>'}).join("")+'</div>'}
+    else{h+='<ul>'+x.l.map(function(s){return '<li>'+fill(s)+'</li>'}).join("")+'</ul>'}
+    h+='</section>'});
+  main.innerHTML=h;count();
+  Array.prototype.forEach.call(tabs.children,function(t,i){t.setAttribute("aria-selected",i===cur)});
+}
+function count(){var a=main.querySelectorAll(".blank"),o=main.querySelectorAll(".blank.on");cnt.textContent="확인 "+o.length+" / "+a.length}
+function set(b,on){b.classList.toggle("on",on);b.textContent=on?b.dataset.a:"□".repeat(b.dataset.a.length)}
+D.forEach(function(d,i){var b=document.createElement("button");b.className="tab";b.innerHTML="<small>"+d.u+"</small>"+d.t.replace(/ 자료/,"");b.onclick=function(){cur=i;render();window.scrollTo(0,0)};tabs.appendChild(b)});
+main.addEventListener("click",function(e){var b=e.target.closest(".blank");if(b){set(b,!b.classList.contains("on"));count()}});
+document.getElementById("hide").onclick=function(){main.querySelectorAll(".blank").forEach(function(b){set(b,false)});count()};
+document.getElementById("show").onclick=function(){main.querySelectorAll(".blank").forEach(function(b){set(b,true)});count()};
+render();
+</script>
+</body>
+</html>
